@@ -1,0 +1,2 @@
+id,pdb,angles_csv,normals_csv
+9rau,data\9rau.pdb,data\9rau_boxes_adjacent_angles.csv,data\9rau_boxes_normals.csv

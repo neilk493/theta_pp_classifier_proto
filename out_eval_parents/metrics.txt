@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+       HELIX       0.90      0.88      0.89     15057
+       SHEET       0.52      0.56      0.54      7344
+        LOOP       0.65      0.64      0.65     14473
+
+    accuracy                           0.72     36874
+   macro avg       0.69      0.69      0.69     36874
+weighted avg       0.73      0.72      0.72     36874

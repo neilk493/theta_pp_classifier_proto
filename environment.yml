@@ -1,0 +1,7 @@
+name: theta-pp
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - dssp
+prefix: C:\Users\neilk\miniconda3\envs\theta-pp
